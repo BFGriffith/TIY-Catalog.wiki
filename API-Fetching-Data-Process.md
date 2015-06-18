@@ -24,6 +24,6 @@
    - `curl --get -i https://openapi.etsy.com/v2/listings/210529014/images\?api_key\=`
     * [x] _ALL THE IMAGES!_
   * [ ] What about those Variations?
-   - Our listing has a `variation value of false` (has no variations) that is why is returning a 403 rejection. Boom!
+   - Our listing has no variations
     * [ ] Got Variations for 1 product...
     * [ ] _ALL THE THINGS!_
